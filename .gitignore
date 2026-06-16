@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+**/.logs/*.log
+backend/data/
+*.tsbuildinfo
+.env
+.env.local
+.vite/
+.playwright-mcp/
+
+
+# APM dependencies
+apm_modules/
